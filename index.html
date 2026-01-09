@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login Page</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  
+  <!-- Left illustration -->
+  <div class="left">
+    <img src="image/login-image.jpeg" alt="Illustration">
+  </div>
+
+  <!-- Right login form -->
+  <div class="right">
+    <div class="logo">✦</div>
+    <h2>Welcome back!</h2>
+    <p>Please enter your details</p>
+
+    <form onsubmit="validateForm(event)">
+      <div class="input-group">
+        <label>Email</label>
+        <input type="text" id="email" placeholder="xyz@gmail.com">
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" id="password" placeholder="••••••••">
+      </div>
+
+      <div class="options">
+        <label><input type="checkbox"> Remember for 30 days</label>
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <button type="submit">Log In</button>
+      <button type="button" class="google-btn">Log in with Google</button>
+
+      <div class="signup">
+        Don't have an account? <a href="#">Sign up</a>
+      </div>
+    </form>
+  </div>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
